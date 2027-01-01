@@ -1,0 +1,13 @@
+{
+  "stores": [
+    { "key": "kain", "name": "Contoh Toko Kain", "city": "Kota Banjarmasin", "address": "Jalan Contoh 1", "contact_phone": "081200000001", "payment_info": "Rekening contoh", "shipping_fee": 15000, "description": "Toko contoh untuk pengujian." },
+    { "key": "purun", "name": "Contoh Toko Purun", "city": "Kota Banjarbaru", "address": "Jalan Contoh 2", "contact_phone": "081200000002", "payment_info": "Rekening contoh", "shipping_fee": 20000, "description": "Toko contoh untuk pengujian." },
+    { "key": "rotan", "name": "Contoh Toko Rotan", "city": "Kabupaten Banjar", "address": "Jalan Contoh 3", "contact_phone": "081200000003", "payment_info": "Rekening contoh", "shipping_fee": 25000, "description": "Toko contoh untuk pengujian." }
+  ],
+  "products": [
+    { "store": "kain", "category": "sasirangan", "name": "Kemeja Sasirangan Contoh", "description": "Barang contoh.", "price": 200000, "stock": 6, "sizes": [{ "label": "M", "stock": 4 }, { "label": "L", "stock": 2 }] },
+    { "store": "kain", "category": "sasirangan", "name": "Setelan Panjang Contoh", "description": "Barang contoh.", "price": 400000, "stock": 3, "sizes": [{ "label": "S", "stock": 1 }, { "label": "M", "stock": 2 }] },
+    { "store": "purun", "category": "anyaman-purun", "name": "Tas Purun Contoh", "description": "Barang contoh.", "price": 90000, "stock": 5 },
+    { "store": "rotan", "category": "rotan", "name": "Lampit Rotan Contoh", "description": "Barang contoh.", "price": 350000, "stock": 2 }
+  ]
+}

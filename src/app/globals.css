@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+/* Tokens documented in docs/DESIGN.md. Components never use raw hex values.
+   The "ulin" names stayed when the palette went from brown to black. */
+@theme {
+  --color-embun: #ffffff;
+  --color-kapas: #ffffff;
+  --color-kartu: #f7f7f7;
+  --color-pil: #f1f1f1;
+  --color-tinta: #141414;
+  --color-abu: #5f5f5f;
+  --color-garis: #7d7d7d;
+  --color-garis-halus: #e5e5e5;
+  --color-ulin: #141414;
+  --color-ulin-terang: #404040;
+  --color-ulin-tua: #0d0d0d;
+  --color-ulin-muda: #ebebeb;
+  --color-rotan: #c69763;
+  --color-rotan-terang: #ffffff;
+  --color-kunyit-muda: #fbebc4;
+  --color-purun: #456032;
+  --color-purun-muda: #e1ebd8;
+  --color-sungai: #1d4f86;
+  --color-sungai-muda: #e1ecf7;
+  --color-bahaya: #c4161c;
+  --color-bahaya-muda: #fbe3e3;
+
+  /* Dye and fibre colours, only for product illustrations until photos arrive. */
+  --color-celup-merah: #a02c4a;
+  --color-celup-biru: #1f4f7c;
+  --color-celup-hijau: #2c6a4d;
+  --color-celup-ungu: #633a78;
+  --color-celup-kuning: #cf8f1c;
+  --color-celup-oranye: #b5502a;
+  --color-serat-jerami: #cda968;
+  --color-serat-lumut: #8c9350;
+  --color-serat-kopi: #96653a;
+  --color-serat-madu: #c58a4a;
+
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+
+  --radius-kontrol: 10px;
+  --radius-kartu: 14px;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    scroll-padding-top: 6rem;
+  }
+
+  body {
+    background: var(--color-embun);
+    color: var(--color-tinta);
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  h1,
+  h2,
+  h3 {
+    letter-spacing: -0.02em;
+  }
+
+  strong,
+  th {
+    font-weight: 600;
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-tinta);
+    outline-offset: 2px;
+  }
+
+  .di-gelap :focus-visible {
+    outline-color: var(--color-rotan-terang);
+  }
+}
+
+@utility wadah {
+  width: 100%;
+  max-width: 1240px;
+  margin-inline: auto;
+  padding-inline: 20px;
+}
+
+@utility tanpa-bilah-gulir {
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,13 @@
+# Only the website is uploaded. The leading slash matters: src/lib/supabase must stay. Once this file exists Vercel stops reading .gitignore, so secrets are listed here too.
+.env*
+/.next
+/node_modules
+/.claude
+.DS_Store
+*.tsbuildinfo
+/laporan
+/HANDOFF.md
+/docs
+/data
+/scripts
+/supabase
